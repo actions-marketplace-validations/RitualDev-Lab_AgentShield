@@ -73,7 +73,7 @@
   "author": "RitualDev Lab (https://github.com/RitualDev-Lab)",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
+    "@biomejs/biome": "^2.6.12",
     "@types/node": "^26.6.6",
     "tsup": "^8.3.5",
     "tsx": "^4.19.2",
